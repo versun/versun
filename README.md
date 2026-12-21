@@ -8,6 +8,7 @@
 - Twitter: [@versunpan](https://x.com/VersunPan)
 
 ### Projects
+- [paseo-email](https://github.com/versun/paseo-email): Paseo plugin: Cross-platform email client plugin for Paseo with IMAP, POP3, SMTP, privacy protection, and custom sender prefixes
 - [paseo-automations](https://github.com/versun/paseo-automations): Paseo plugin: Manage local scheduled script and agent jobs plus GitHub, Gitea, and GitLab event triggers in one calm workspace.
 - [paseo-todo](https://github.com/versun/paseo-todo): Paseo plugin: TODO task lists backed by plain TODO.md files
 - [paseo-turnline](https://github.com/versun/paseo-turnline): A Paseo workspace plugin for inspecting every agent turn on a scrollable, reversible timeline: prompts, thinking, tool calls, replies, per-step token usage, cache hit rate, duration, cost, and provider prompt context.
