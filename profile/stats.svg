@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Versun&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 781, Total Commits  (last year) : 1592, Total PRs: 164, Total Issues: 78, Contributed to (last year): 18</desc>
+        <desc id="descId">Total Stars Earned: 781, Total Commits  (last year) : 1593, Total PRs: 164, Total Issues: 78, Contributed to (last year): 18</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 16.516862992716458;
+        stroke-dashoffset: 16.53427640999104;
       }
     }
   
